@@ -1,0 +1,156 @@
+body{
+    margin: 0;
+    font-family: 'Inter';
+    position: relative;
+}
+header{
+    display: flex;
+}
+.ih{
+    width: 200px;
+    height: 100px;
+    object-fit: contain;
+    margin-left: -30px;
+}
+.th{
+    width: 1px;
+    height: 80px;
+    background-color: black;
+    margin-top: 7px;
+    margin-right: 20px;
+    left: -30px;
+}
+h2{
+    position: relative;
+    top: 10px;
+    font-weight: 500;
+}
+nav{
+    position: relative;
+    background-color: #F3F2F1;
+    width: 100%;
+    height: 250px;
+    bottom: 30px;
+}
+h1{
+    margin-left: 50px;
+    font-size: 60px;
+}
+main{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding-left: 20px;
+}
+.d1{
+    left: 30px;
+}
+.id1{
+    width: 250px;
+    height: 150px;
+    object-fit: contain;
+}
+.td1{
+    margin-left: 30px;
+    color: slategray;
+}
+.d2{
+    left: 30px;
+}
+.id2{
+    width: 270px;
+    height: 150px;
+    margin-bottom: 0;
+}
+.td2{
+    margin-left: 50px;
+    color: slategray;
+    margin-bottom: 30px;
+}
+.d3{
+    left: 30px;
+}
+.id3{
+    width: 270px;
+    height: 150px;
+    margin-bottom: 0;
+}
+.td3{
+    margin-left: 50px;
+    color: slategray;
+    margin-bottom: 30px;
+}
+.d4{
+    left: 30px;
+}
+.id4{
+    width: 270px;
+    height: 150px;
+    margin-bottom: 0;
+    object-fit: contain;
+}
+.td4{
+    margin-left: 50px;
+    color: slategray;
+    margin-bottom: 30px;
+}
+.d5{
+    left: 30px;
+}
+.id5{
+    width: 270px;
+    height: 200px;
+    margin-bottom: 0;
+    object-fit: contain;
+}
+.td5{
+    color: slategray;
+    margin-bottom: 30px;
+}
+.d6{
+    left: 30px;
+}
+.id6{
+    width: 300px;
+    height: 200px;
+    margin-bottom: 0;
+    margin-right: 30px;
+    object-fit: contain;
+}
+.td6{
+    color: slategray;
+    margin-bottom: 30px;
+    margin-left: 70px;
+}
+.d7{
+    left: 30px;
+}
+.id7{
+    width: 300px;
+    height: 200px;
+    margin-bottom: 0;
+    margin-right: 30px;
+    object-fit: contain;
+}
+.td7{
+    color: slategray;
+    margin-bottom: 30px;
+    margin-left: 80px;
+}
+footer{
+    margin-top: 150px;
+    display: flex;
+    flex-direction: row;
+    background-color: #F3F2F1;
+}
+.iComfort{
+    width: 250px;
+    height: 170px;
+}
+h5{
+    margin-top: 75px;
+    margin-left: 500px;
+    font-size: large;
+}
